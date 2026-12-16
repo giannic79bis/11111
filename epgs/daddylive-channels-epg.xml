@@ -14692,110 +14692,18 @@
     <title lang="bg">bTV Новините – късна емисия -</title>
     <category lang="bg">Новини</category>
   </programme>
-  <channel id="ESPN.br">
-    <icon src="https://www.clarotvmais.com.br/img/channels/espn.png" />
-    <icon src="https://www.clarotvmais.com.br/img/channels/espn.png" />
-    <url>http://www.clarotvmais.com.br</url>
-    <display-name lang="pt">ESPN</display-name>
-  </channel>
   <channel id="ESPN.2.br">
     <icon src="https://www.clarotvmais.com.br/img/channels/espn_2.png" />
     <icon src="https://www.clarotvmais.com.br/img/channels/espn_2.png" />
     <url>http://www.clarotvmais.com.br</url>
     <display-name lang="pt">ESPN 2</display-name>
   </channel>
-  <programme channel="ESPN.br" start="20261215050000 +0000" stop="20261215070000 +0000">
-    <title lang="pt">VT - Manchester City x Chelsea</title>
-    <desc lang="pt">Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630981_epg.jpg" />
-  </programme>
-  <programme channel="ESPN.br" start="20261215070000 +0000" stop="20261215090000 +0000">
-    <title lang="pt">Mundo F</title>
-    <desc lang="pt">Tudo que gira em torno do universo do futebol internacional. Grandes temas, clubes e personagens ganham holofotes e são tratados com uma linguagem contemporânea e jovem.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116562_epg.jpg" />
-    <episode-num system="onscreen">S84 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261215090000 +0000" stop="20261215100000 +0000">
-    <title lang="pt">Linha de Passe: Mesa-Redonda</title>
-    <desc lang="pt">Os craques da ESPN se reúnem na mesa redonda de maior prestígio do futebol. O debate mais acalorado, as melhores críticas, comentários e a análise completa da rodada.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072891_epg.jpg" />
-    <episode-num system="onscreen">S86 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261215100000 +0000" stop="20261215110000 +0000">
-    <title lang="pt">Resenha da Rodada</title>
-    <desc lang="pt">Comandado por André Plihal, o programa recebe semanalmente jogadores e ex-jogadores de futebol para a resenha. Papo solto, cheio de histórias de um jeito bem moleque.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000077279_epg.jpg" />
-    <episode-num system="onscreen">S87 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261215110000 +0000" stop="20261215120000 +0000">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
-    <episode-num system="onscreen">S88 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261215120000 +0000" stop="20261215140000 +0000">
-    <title lang="pt">VT - Lazio x Roma</title>
-    <desc lang="pt">Lazio e Roma jogam pela 15ª rodada do Primeiro Turno do Campeonato Italiano, no Olímpico de Roma, em Roma, Itália.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631056_epg.jpg" />
-  </programme>
-  <programme channel="ESPN.br" start="20261215140000 +0000" stop="20261215160000 +0000">
-    <title lang="pt">Sportscenter - Ao Vivo</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
-    <episode-num system="onscreen">S81 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261215160000 +0000" stop="20261215180000 +0000">
-    <title lang="pt">F Show - Ao Vivo</title>
-    <desc lang="pt">Um verdadeiro show sobre futebol. Aqui cabe de tudo. Jornalismo, opinião e entretenimento em um tom acalorado, de certa maneira indignado, apimentado, humor inteligente e aquele sarcasmo inerente ao universo do torcedor.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116561_epg.jpg" />
-    <episode-num system="onscreen">S83 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261215180000 +0000" stop="20261215195500 +0000">
-    <title lang="pt">Mundo F - Ao Vivo</title>
-    <desc lang="pt">Tudo que gira em torno do universo do futebol internacional. Grandes temas, clubes e personagens ganham holofotes e são tratados com uma linguagem contemporânea e jovem.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116562_epg.jpg" />
-    <episode-num system="onscreen">S85 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261215195500 +0000" stop="20261215220000 +0000">
-    <title lang="pt">Zaragoza x Barcelona - Ao Vivo</title>
-    <desc lang="pt">Zaragoza e Barcelona se enfrentam na fase 32 avos pela Copa do Rei no Ibercaja Estadio, Espanha.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636191_epg.jpg" />
-  </programme>
-  <programme channel="ESPN.br" start="20261215220000 +0000" stop="20261215233000 +0000">
-    <title lang="pt">Equipe F - Ao Vivo</title>
-    <desc lang="pt">Futebol é com a gente. Somos autoridades no assunto. EQUIPE F traz a marca que chancela o olhar ESPN para o futebol. O fã de esporte está escalado para o time.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116559_epg.jpg" />
-    <episode-num system="onscreen">S89 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261215233000 +0000" stop="20261216010000 +0000">
-    <title lang="pt">Sportscenter - Ao Vivo</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
-    <episode-num system="onscreen">S80 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261216010000 +0000" stop="20261216020000 +0000">
-    <title lang="pt">Bola da Vez: Clarence Seedorf</title>
-    <desc lang="pt">O principal programa de entrevistas dos canais ESPN recebe grandes nomes do esporte nacional e internacional, que respondem às perguntas da bancada de entrevistadores.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073187_epg.jpg" />
-    <episode-num system="onscreen">S82 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261216020000 +0000" stop="20261216030000 +0000">
-    <title lang="pt">Sportscenter - Ao Vivo</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
-    <episode-num system="onscreen">S83 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261216030000 +0000" stop="20261216040000 +0000">
-    <title lang="pt">Bola da Vez: Clarence Seedorf</title>
-    <desc lang="pt">O principal programa de entrevistas dos canais ESPN recebe grandes nomes do esporte nacional e internacional, que respondem às perguntas da bancada de entrevistadores.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073187_epg.jpg" />
-    <episode-num system="onscreen">S80 E350</episode-num>
-  </programme>
-  <programme channel="ESPN.br" start="20261216040000 +0000" stop="20261216060000 +0000">
-    <title lang="pt">VT - Liverpool x Leeds</title>
-    <desc lang="pt">Grandes craques, técnicos de renome, torcedores e muitos outros personagens reunidos: é impossível caminhar sozinho. Sinta a paixão e a emoção de cada jogo.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630980_epg.jpg" />
-  </programme>
+  <channel id="ESPN.br">
+    <icon src="https://www.clarotvmais.com.br/img/channels/espn.png" />
+    <icon src="https://www.clarotvmais.com.br/img/channels/espn.png" />
+    <url>http://www.clarotvmais.com.br</url>
+    <display-name lang="pt">ESPN</display-name>
+  </channel>
   <programme channel="ESPN.br" start="20261216060000 +0000" stop="20261216080000 +0000">
     <title lang="pt">Mundo F</title>
     <desc lang="pt">Tudo que gira em torno do universo do futebol internacional. Grandes temas, clubes e personagens ganham holofotes e são tratados com uma linguagem contemporânea e jovem.</desc>
@@ -15009,12 +14917,12 @@
   <programme channel="ESPN.br" start="20261218172000 +0000" stop="20261218193000 +0000">
     <title lang="pt">Frosinone x Lazio - Ao Vivo</title>
     <desc lang="pt">Frosinone e Lazio jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Benito Stirpe, em Frosinone, Itália.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000597557_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636193_epg.jpg" />
   </programme>
   <programme channel="ESPN.br" start="20261218193000 +0000" stop="20261218214500 +0000">
     <title lang="pt">Lecce x Internazionale - Ao Vivo</title>
     <desc lang="pt">Lecce e Internazionale jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Via Del Mare, em Lecce, Itália.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000597557_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636207_epg.jpg" />
   </programme>
   <programme channel="ESPN.br" start="20261218214500 +0000" stop="20261218233000 +0000">
     <title lang="pt">Equipe F - Ao Vivo</title>
@@ -15051,94 +14959,100 @@
     <desc lang="pt">A UEFA Women's Champions League representa o que há de melhor no futebol europeu de clubes. Na renovada edição 2025/26, cada jogo conta!</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631103_epg.jpg" />
   </programme>
-  <programme channel="ESPN.2.br" start="20261215053000 +0000" stop="20261215080000 +0000">
-    <title lang="pt">VT - ESPN KnockOut: PBC: Erislandy Lara x Tim Tszyu</title>
-    <desc lang="pt">Boxeadores de elite, jovens promessas e os melhores cards, tudo em um só lugar.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631089_epg.jpg" />
+  <programme channel="ESPN.br" start="20261219060000 +0000" stop="20261219070000 +0000">
+    <title lang="pt">Mundo F</title>
+    <desc lang="pt">Tudo que gira em torno do universo do futebol internacional. Grandes temas, clubes e personagens ganham holofotes e são tratados com uma linguagem contemporânea e jovem.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000116562_epg.jpg" />
+    <episode-num system="onscreen">S83 E353</episode-num>
   </programme>
-  <programme channel="ESPN.2.br" start="20261215080000 +0000" stop="20261215090000 +0000">
-    <title lang="pt">VT - NFL: Houston Texans x Washington Commanders</title>
-    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631107_epg.jpg" />
-  </programme>
-  <programme channel="ESPN.2.br" start="20261215090000 +0000" stop="20261215100000 +0000">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
-    <episode-num system="onscreen">S86 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.2.br" start="20261215100000 +0000" stop="20261215110000 +0000">
-    <title lang="pt">Sportscenter</title>
-    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
-    <episode-num system="onscreen">S87 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.2.br" start="20261215110000 +0000" stop="20261215120000 +0000">
-    <title lang="pt">ESPN League</title>
-    <desc lang="pt">Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei).</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082279_epg.jpg" />
-    <episode-num system="onscreen">S8 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.2.br" start="20261215120000 +0000" stop="20261215143000 +0000">
-    <title lang="pt">VT - NFL: Pittsburgh Steelers x Jacksonville Jaguars</title>
-    <desc lang="pt">Touchdowns, lançaments e tackles impactantes, jogadas acrobáticas que ficam para a história. A elite do futebol americano compete temporada após temporada em busca do Troféu Vince Lombardi.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631109_epg.jpg" />
-  </programme>
-  <programme channel="ESPN.2.br" start="20261215143000 +0000" stop="20261215162500 +0000">
-    <title lang="pt">VT - Arsenal x Bournemouth</title>
-    <desc lang="pt">Grandes craques, técnicos de renome, torcedores tradicionais e muitos outros personagens reunidos: é a maior liga de futebol do mundo! Sinta a paixão e a emoção de cada jogo.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001630974_epg.jpg" />
-  </programme>
-  <programme channel="ESPN.2.br" start="20261215162500 +0000" stop="20261215165500 +0000">
-    <title lang="pt">Visão ESPN: Os Bastidores de Montevidéu</title>
-    <desc lang="pt">Apresentadores, narradores e comentaristas lembram momentos marcantes das transmissões de futebol internacional dos canais ESPN.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000597557_epg.jpg" />
+  <programme channel="ESPN.br" start="20261219070000 +0000" stop="20261219073000 +0000">
+    <title lang="pt">Premier League Stories</title>
+    <desc lang="pt">Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e histórias sobre a paixão do torcedor pelo futebol inglês.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000944327_epg.jpg" />
     <rating system="BR">
       <value>1</value>
     </rating>
   </programme>
-  <programme channel="ESPN.2.br" start="20261215165500 +0000" stop="20261215175500 +0000">
-    <title lang="pt">Heisman Trophy Ceremony</title>
-    <desc lang="pt">Sinopse não disponível.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000119784_epg.jpg" />
-    <episode-num system="onscreen">S83 E349</episode-num>
+  <programme channel="ESPN.br" start="20261219073000 +0000" stop="20261219093000 +0000">
+    <title lang="pt">VT - Frosinone x Lazio</title>
+    <desc lang="pt">Frosinone e Lazio jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Benito Stirpe, em Frosinone, Itália.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636194_epg.jpg" />
   </programme>
-  <programme channel="ESPN.2.br" start="20261215175500 +0000" stop="20261215200000 +0000">
-    <title lang="pt">Zamora x Real Betis - Ao Vivo</title>
-    <desc lang="pt">Zamora e Real Betis se enfrentam pela segunda fase da Copa do Rei no Ruta de la Plata, Espanha.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636261_epg.jpg" />
+  <programme channel="ESPN.br" start="20261219093000 +0000" stop="20261219112000 +0000">
+    <title lang="pt">VT - Kasimpasa x Fenerbahce</title>
+    <desc lang="pt">Torcidas apaixonadas e estádios vibrantes. O futebol turco é famoso pela garra, os grandes duelos e jogadores que dão tudo de si.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636198_epg.jpg" />
   </programme>
-  <programme channel="ESPN.2.br" start="20261215200000 +0000" stop="20261215223000 +0000">
-    <title lang="pt">VT - NBA: Philadelphia 76ers x Orlando Magic</title>
-    <desc lang="pt">As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000797123_epg.jpg" />
-  </programme>
-  <programme channel="ESPN.2.br" start="20261215223000 +0000" stop="20261215225000 +0000">
-    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
-    <desc lang="pt">Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073469_epg.jpg" />
-    <episode-num system="onscreen">S89 E349</episode-num>
-  </programme>
-  <programme channel="ESPN.2.br" start="20261215225000 +0000" stop="20261216010000 +0000">
-    <title lang="pt">NBB: Flamengo x Corinthians - Ao Vivo</title>
-    <desc lang="pt">O NBB é o nosso basquete! De Norte ao Sul, veja todas as semanas os melhores jogadores e as equipes de elite do Brasil em ação!</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631137_epg.jpg" />
-  </programme>
-  <programme channel="ESPN.2.br" start="20261216010000 +0000" stop="20261216020000 +0000">
-    <title lang="pt">VT - NFL: Los Angeles Rams x San Francisco 49ers</title>
-    <desc lang="pt">Touchdowns, viradas espetaculares, jogadas que entram para a história e os melhores atletas em campo. A NFL reúne a elite do futebol americano.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631112_epg.jpg" />
-  </programme>
-  <programme channel="ESPN.2.br" start="20261216020000 +0000" stop="20261216040000 +0000">
-    <title lang="pt">Basquete Universitário: Air Force x Utah - Ao Vivo</title>
-    <desc lang="pt">As futuras estrelas da NBA começam a brilhar no basquete universitário! Jogos incríveis mostram de quais equipes saem as grandes revelações.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631113_epg.jpg" />
-  </programme>
-  <programme channel="ESPN.2.br" start="20261216040000 +0000" stop="20261216050000 +0000">
+  <programme channel="ESPN.br" start="20261219112000 +0000" stop="20261219122000 +0000">
     <title lang="pt">Sportscenter</title>
     <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
-    <episode-num system="onscreen">S81 E350</episode-num>
+    <episode-num system="onscreen">S88 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.br" start="20261219122000 +0000" stop="20261219143000 +0000">
+    <title lang="pt">Brentford x Newcastle - Ao Vivo</title>
+    <desc lang="pt">Brentford e Newcastle jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636173_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.br" start="20261219143000 +0000" stop="20261219145000 +0000">
+    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
+    <desc lang="pt">Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073469_epg.jpg" />
+    <episode-num system="onscreen">S81 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.br" start="20261219145000 +0000" stop="20261219170000 +0000">
+    <title lang="pt">Bournemouth x Coventry City - Ao Vivo</title>
+    <desc lang="pt">Bournemouth e Coventry City jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League, no Vitality Stadium, em Bournemouth, Reino Unido.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636170_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.br" start="20261219170000 +0000" stop="20261219172000 +0000">
+    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
+    <desc lang="pt">Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073469_epg.jpg" />
+    <episode-num system="onscreen">S84 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.br" start="20261219172000 +0000" stop="20261219193000 +0000">
+    <title lang="pt">Liverpool x Tottenham Hotspur - Ao Vivo</title>
+    <desc lang="pt">Liverpool e Tottenham Hotspur jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League, no Anfield, em Merseyside, Inglaterra.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636209_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.br" start="20261219193000 +0000" stop="20261219214500 +0000">
+    <title lang="pt">Roma x Juventus - Ao Vivo</title>
+    <desc lang="pt">Roma e Juventus jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Olímpico de Roma, em Roma, Itália.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636210_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.br" start="20261219214500 +0000" stop="20261219224500 +0000">
+    <title lang="pt">Bola da Vez</title>
+    <desc lang="pt">O principal programa de entrevistas dos canais ESPN recebe grandes nomes do esporte nacional e internacional, que respondem às perguntas da bancada de entrevistadores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073187_epg.jpg" />
+    <episode-num system="onscreen">S88 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.br" start="20261219224500 +0000" stop="20261220010000 +0000">
+    <title lang="pt">Campeonato Argentino: Troféu de Campeões - Ao Vivo</title>
+    <desc lang="pt">Com muita paixão nas arquibancadas e disputas emocionantes dentro de campo, o futebol argentino reúne a combinação ideal para fãs da redonda.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636181_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.br" start="20261220010000 +0000" stop="20261220020000 +0000">
+    <title lang="pt">Sportscenter - Ao Vivo</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S82 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.br" start="20261220020000 +0000" stop="20261220030000 +0000">
+    <title lang="pt">Bola da Vez</title>
+    <desc lang="pt">O principal programa de entrevistas dos canais ESPN recebe grandes nomes do esporte nacional e internacional, que respondem às perguntas da bancada de entrevistadores.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073187_epg.jpg" />
+    <episode-num system="onscreen">S83 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.br" start="20261220030000 +0000" stop="20261220050000 +0000">
+    <title lang="pt">VT - Manchester City x Hull City</title>
+    <desc lang="pt">Manchester City e Hull City jogam pela 16ª rodada do Primeiro Turno da Campeonato Premier League, no Etihad Stadium, em Manchester, Inglaterra.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636257_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.br" start="20261220050000 +0000" stop="20261220070000 +0000">
+    <title lang="pt">VT - Birmingham x West Ham</title>
+    <desc lang="pt">A segunda divisão inglesa é disputada por 24 clubes que querem conquistar uma das vagas para competir na tão sonhada Premier League.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636197_epg.jpg" />
   </programme>
   <programme channel="ESPN.2.br" start="20261216050000 +0000" stop="20261216070000 +0000">
     <title lang="pt">VT - Crystal Palace x Manchester United</title>
@@ -15198,7 +15112,7 @@
   <programme channel="ESPN.2.br" start="20261216190000 +0000" stop="20261216193000 +0000">
     <title lang="pt">Visão ESPN: Os Bastidores de Montevidéu</title>
     <desc lang="pt">Apresentadores, narradores e comentaristas lembram momentos marcantes das transmissões de futebol internacional dos canais ESPN.</desc>
-    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0000597557_epg.jpg" />
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636196_epg.jpg" />
     <rating system="BR">
       <value>1</value>
     </rating>
@@ -15471,6 +15385,106 @@
     <title lang="pt">VT - NFL: Pittsburgh Steelers x Jacksonville Jaguars</title>
     <desc lang="pt">Touchdowns, lançaments e tackles impactantes, jogadas acrobáticas que ficam para a história. A elite do futebol americano compete temporada após temporada em busca do Troféu Vince Lombardi.</desc>
     <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631109_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219063000 +0000" stop="20261219090000 +0000">
+    <title lang="pt">VT - NHL: Chicago Blackhawks x Ottawa Senators</title>
+    <desc lang="pt">A NHL é o principal campeonato de hóquei no gelo do mundo. Grandes equipes americanas e canadenses, também recheadas de estrelas europeias, disputam o concorrido título da Stanley Cup.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001631134_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219090000 +0000" stop="20261219100000 +0000">
+    <title lang="pt">Sportscenter</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S86 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219100000 +0000" stop="20261219110000 +0000">
+    <title lang="pt">Sportscenter</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S87 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219110000 +0000" stop="20261219120000 +0000">
+    <title lang="pt">ESPN League</title>
+    <desc lang="pt">Análise completa das principais ligas esportivas americanas: NFL (futebol americano), NBA (basquete), MLB (baseball) e NHL (hóquei).</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000082279_epg.jpg" />
+    <episode-num system="onscreen">S8 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219120000 +0000" stop="20261219140000 +0000">
+    <title lang="pt">VT - Lecce x Internazionale</title>
+    <desc lang="pt">Lecce e Internazionale jogam pela 16ª rodada do Primeiro Turno do Campeonato Italiano, no Via Del Mare, em Lecce, Itália.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636208_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219140000 +0000" stop="20261219155500 +0000">
+    <title lang="pt">VT - NBB: Minas x Mogi</title>
+    <desc lang="pt">O NBB é o nosso basquete! De norte a sul, toda semana, veja os melhores jogadores e as equipes de elite do Brasil em ação.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636289_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219155500 +0000" stop="20261219180000 +0000">
+    <title lang="pt">Galatasaray x Alanyaspor - Ao Vivo</title>
+    <desc lang="pt">Galatasaray e Alanyaspor jogam pela 16ª rodada do Primeiro Turno do Campeonato Turco.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636292_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219180000 +0000" stop="20261219183000 +0000">
+    <title lang="pt">UEFA Women's Champions League Highlight Show</title>
+    <desc lang="pt">A UEFA Women's Champions League representa o que há de melhor no futebol europeu de clubes. Na renovada edição 2025/26, cada jogo conta!</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000117509_epg.jpg" />
+    <episode-num system="onscreen">S85 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219183000 +0000" stop="20261219210000 +0000">
+    <title lang="pt">Tênis: One Last Backhand - Ao Vivo</title>
+    <desc lang="pt">"O melhor do Tênis Internacional você assiste nos canais ESPN.".</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636286_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219210000 +0000" stop="20261219220000 +0000">
+    <title lang="pt">Roland Garros 2026: Tournament Review</title>
+    <desc lang="pt">É o torneio do saibro! Com uma ligação especial com os torcedores do Brasil, Roland Garros é o segundo Grand Slam da temporada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001593460_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219220000 +0000" stop="20261219230000 +0000">
+    <title lang="pt">2026 Wimbledon Official Film</title>
+    <desc lang="pt">Disputado desde 1877, é o mais antigo torneio de tênis do mundo e o terceiro torneio Grand Slam da temporada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001544676_epg.jpg" />
+    <rating system="BR">
+      <value>1</value>
+    </rating>
+  </programme>
+  <programme channel="ESPN.2.br" start="20261219230000 +0000" stop="20261220000000 +0000">
+    <title lang="pt">US Open Review Show</title>
+    <desc lang="pt">Quarto e último Grand Slam da temporada, o US Open é disputado em quadras rápidas. Veja os principais tenistas da ATP e da WTA em busca do título em Nova York.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001572946_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.2.br" start="20261220000000 +0000" stop="20261220010000 +0000">
+    <title lang="pt">Laver Cup Review Show</title>
+    <desc lang="pt">Sinopse não disponível.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001220131_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.2.br" start="20261220010000 +0000" stop="20261220013000 +0000">
+    <title lang="pt">Show da Rodada da Copa da Liga</title>
+    <desc lang="pt">Assista a todos os destaques de todas as partidas da rodada da Copa da Liga Inglesa.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000115127_epg.jpg" />
+    <episode-num system="onscreen">S82 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.2.br" start="20261220013000 +0000" stop="20261220020000 +0000">
+    <title lang="pt">Sportscenter Abre o Jogo - Ao Vivo</title>
+    <desc lang="pt">Abertura da transmissão das grandes competições esportivas. Análises completas, materiais exclusivos e todas as últimas notícias sobre o evento que virá a seguir.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000073469_epg.jpg" />
+    <episode-num system="onscreen">S82 E353</episode-num>
+  </programme>
+  <programme channel="ESPN.2.br" start="20261220020000 +0000" stop="20261220043000 +0000">
+    <title lang="pt">NBA: Los Angeles Lakers x Denver Nuggets - Ao Vivo</title>
+    <desc lang="pt">As estrelas do basquete mostram suas habilidades na melhor liga do mundo. Jogos incríveis com emoção garantida.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001636293_epg.jpg" />
+  </programme>
+  <programme channel="ESPN.2.br" start="20261220043000 +0000" stop="20261220053000 +0000">
+    <title lang="pt">Sportscenter</title>
+    <desc lang="pt">O telejornal esportivo mais assistido no mundo! Os principais fatos, imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião transparente, sem abrir mão do bom humor.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/00000000072890_epg.jpg" />
+    <episode-num system="onscreen">S81 E354</episode-num>
+  </programme>
+  <programme channel="ESPN.2.br" start="20261220053000 +0000" stop="20261220063000 +0000">
+    <title lang="pt">Roland Garros 2026: Tournament Review</title>
+    <desc lang="pt">É o torneio do saibro! Com uma ligação especial com os torcedores do Brasil, Roland Garros é o segundo Grand Slam da temporada.</desc>
+    <icon src="https://www.clarotvmais.com.br/images_epg/420_236/0001593460_epg.jpg" />
   </programme>
   <channel id="RTL.de">
     <display-name lang="de">RTL</display-name>
@@ -81866,1024 +81880,1011 @@
     <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/e749e17645474869bff721b36d769b44/version/3" />
     <url>http://www.cellcom.co.il</url>
   </channel>
-  <programme start="20261215071000 +0000" stop="20261215080500 +0000" channel="ONE.HD.il">
-    <title lang="he">ברלוסקוני: קללת הניצחון</title>
-    <sub-title lang="he">2. המגרש הפוליטי(ש.ח)</sub-title>
-    <desc lang="he">סילביו ברלוסקוני מחליט לעבור ממגרש הכדורגל למגרש הפוליטי ומפתיע את כולם כשהוא נבחר לראשות הממשלה. מהר מאוד הוא מגלה שמה שעובד בכדורגל לא עובד בפוליטיקה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215080500 +0000" stop="20261215094500 +0000" channel="ONE.HD.il">
-    <title lang="he">ל. ספרדית 2026/27</title>
-    <sub-title lang="he">אלצ'ה/סביליה(ש.ח)</sub-title>
-    <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: אלצ'ה מארחת את סביליה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215094500 +0000" stop="20261215100000 +0000" channel="ONE.HD.il">
-    <title lang="he">ל. ספרדית 2026/27</title>
-    <sub-title lang="he">את. בילבאו/ר. מדריד - תקציר מורחב(ש.ח)</sub-title>
-    <desc lang="he">ריאל מדריד המשיכה לאכזב ולהתרחק מברצלונה, הפעם סיימה ב-1-1 בלבד מול אתלטיק בילבאו.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="ONE.HD.il">
-    <title lang="he">ONE Podcasts - ריאל מדריד</title>
-    <sub-title lang="he">שבוע מושלם</sub-title>
-    <desc lang="he">ריאל מדריד מסכמת שבוע מושלם עם 4:2 על ארסנל ו-0:5 על אוססונה. מוריניו, אמבפה, קמאבינגה, גולר, בלינגהאם ועתיד הברזילאים - וגם המאבק על התארים והמשחקים הבאים.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215110000 +0000" stop="20261215130000 +0000" channel="ONE.HD.il">
-    <title lang="he">ישיר! ONE Podcasts - שיחת היום</title>
-    <desc lang="he">תוכנית הספורט שמביאה לכם את כל מה שחם - "שיחת היום" מארחת מדי פרק את כתבי וכתבות אתר ONE לשיחה פתוחה על האירועים המרכזיים שמסעירים את עולם הספורט. יחד עם גידי ליפקין, העורך הראשי של ONE.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="ONE.HD.il">
-    <title lang="he">האבולוציה של הספורט</title>
-    <sub-title lang="he">שחייה(ש.ח)</sub-title>
-    <desc lang="he">התוכנית מראה כיצד התפתח ספורט השחייה לאורך השנים, מהבריכות, דרך הסגנונות ועד לטכנולוגיית בגדי השחייה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215133000 +0000" stop="20261215142000 +0000" channel="ONE.HD.il">
-    <title lang="he">הממלכה</title>
-    <sub-title lang="he">פרק 4(ש.ח)</sub-title>
-    <desc lang="he">העונה הסדירה מגיעה לישורת האחרונה וה"צ'יפס" מתמודדים עם חזית כפולה: ניסיון לסיים במקום הראשון לקראת הפלייאוף ומכת פציעות שתוקפת כמה מכוכבי הקבוצה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215142000 +0000" stop="20261215145000 +0000" channel="ONE.HD.il">
-    <title lang="he">50 שנים של ספורט</title>
-    <sub-title lang="he">2024(ש.ח)</sub-title>
-    <desc lang="he">האירועים המרכזיים משנת 2024 בעולם הספורט: הספורטאים הבולטים מאולימפיאדת פריז, ההצלחות של נבחרת ארגנטינה וספרד בכדורגל והשינויים שחלו בכדורסל הנשים בזכות קייטלין קלארק.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215145000 +0000" stop="20261215150000 +0000" channel="ONE.HD.il">
-    <title lang="he">טאפסים</title>
-    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
-    <desc lang="he">מנות קטנות וטעימות של כדורגל ספרדי.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215150000 +0000" stop="20261215164500 +0000" channel="ONE.HD.il">
-    <title lang="he">ל. ספרדית 2026/27</title>
-    <sub-title lang="he">את. מדריד/ולנסיה(ש.ח)</sub-title>
-    <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: אתלטיקו מדריד מארחת את ולנסיה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215164500 +0000" stop="20261215171500 +0000" channel="ONE.HD.il">
-    <title lang="he">תמונות ניצחון</title>
-    <sub-title lang="he">מונדיאל הנשים 2015(ש.ח)</sub-title>
-    <desc lang="he">רגעים היסטוריים מעולם הספורט, והפעם, השלושער של קרלי לויד בגמר מונדיאל הנשים ב-2015, ריצת 400 מטרים של קתי פרימן באולימפיאדת סידני 2000 ו"התפיסה" בפוטבול האמריקני.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215171500 +0000" stop="20261215173500 +0000" channel="ONE.HD.il">
-    <title lang="he">ל. ספרדית 2026/27</title>
-    <sub-title lang="he">ברצלונה/ד. אלאבס - תקציר מורחב(ש.ח)</sub-title>
-    <desc lang="he">ברצלונה התאוששה מהר מאוד מהאכזבה בקלאסיקו, והתפוצצה על אלאבס עם 6-1 בקאמפ נואו.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215173500 +0000" stop="20261215174500 +0000" channel="ONE.HD.il">
-    <title lang="he">טאפסים</title>
-    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
-    <desc lang="he">מנות קטנות וטעימות של כדורגל ספרדי.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215174500 +0000" stop="20261215184500 +0000" channel="ONE.HD.il">
-    <title lang="he">ברלוסקוני: קללת הניצחון</title>
-    <sub-title lang="he">1. רכישת מילאן(ש.ח)</sub-title>
-    <desc lang="he">סילביו ברלוסקוני רוכש את מילאן, הקבוצה שאהד בילדותו, ומביא אותה לפסגת איטליה ואירופה. במקביל, הוא מפתח שאיפות פוליטיות ולוטש עיניים לתפקיד החשוב ביותר באיטליה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215184500 +0000" stop="20261215203000 +0000" channel="ONE.HD.il">
-    <title lang="he">ל. ספרדית 2026/27</title>
-    <sub-title lang="he">מלאגה/ברצלונה(ש.ח)</sub-title>
-    <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: מלאגה מארחת את ברצלונה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215203000 +0000" stop="20261215210000 +0000" channel="ONE.HD.il">
-    <title lang="he">האבולוציה של הספורט</title>
-    <sub-title lang="he">גלובליזציה בספורט(ש.ח)</sub-title>
-    <desc lang="he">התוכנית עוסקת בתהליך הגלובליזציה של ליגות הספורט ובהפיכתן למותגים בינלאומיים מצליחים. היא מתמקדת בהתרחבות ליגות הפוטבול והבייסבול לשווקים חדשים, לצד האתגרים הכרוכים בשמירה על הזהות המקומית.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215210000 +0000" stop="20261215211500 +0000" channel="ONE.HD.il">
-    <title lang="he">טאפסים</title>
-    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
-    <desc lang="he">מנות קטנות וטעימות של כדורגל ספרדי.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215211500 +0000" stop="20261215230000 +0000" channel="ONE.HD.il">
-    <title lang="he">ל. ספרדית 2026/27</title>
-    <sub-title lang="he">ר. מדריד/אוססונה(ש.ח)</sub-title>
-    <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: ריאל מדריד מארחת את אוססונה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215230000 +0000" stop="20261215231500 +0000" channel="ONE.HD.il">
-    <title lang="he">ל. ספרדית 2026/27</title>
-    <sub-title lang="he">מלאגה/ברצלונה - תקציר מורחב(ש.ח)</sub-title>
-    <desc lang="he">ברצלונה המשיכה לדהור לפסגת הטבלה, והפעם עם 6-0 על האחרונה בטבלה מלאגה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261215231500 +0000" stop="20261216000000 +0000" channel="ONE.HD.il">
-    <title lang="he">אליפות העולם בפוקר 2025</title>
-    <sub-title lang="he">פרק 7(ש.ח)</sub-title>
-    <desc lang="he">אליפות העולם בפוקר 2025 - הארוע המרכזי - השחקנים מתחילים את הטורניר הגדול בעולם רק אחד יקח את הפרס הגדול.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261216000000 +0000" stop="20261216021500 +0000" channel="ONE.HD.il">
-    <title lang="he">פוטבול מכללות 2026/27</title>
-    <sub-title lang="he">רייס/טמפל(ש.ח)</sub-title>
-    <desc lang="he">פוטבול מכללות 2026/27: רייס נגד טמפל.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261216021500 +0000" stop="20261216023500 +0000" channel="ONE.HD.il">
-    <title lang="he">ל. ספרדית 2026/27</title>
-    <sub-title lang="he">ברצלונה/ויאריאל - תקציר מורחב(ש.ח)</sub-title>
-    <desc lang="he">כבר אחרי 7 דקות ברצלונה נקלעה לפיגור כפול מול ויאריאל בקאמפ נואו, אבל הפכה במחצית השנייה למרות שלאמין ימאל החמיץ מהנקודה הלבנה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261216023500 +0000" stop="20261216030000 +0000" channel="ONE.HD.il">
-    <title lang="he">מעבר למגרש</title>
-    <sub-title lang="he">נהואל טנאגליה(ש.ח)</sub-title>
-    <desc lang="he">נהואל טנאגליה, שחקנה הארגנטינאי של דפורטיבו אלאבס, מספר על דרכו במועדון, הרגעים הבלתי נשכחים על המגרש והקשר המיוחד שרקם עם האוהדים, העיר ויטוריה והתרבות המקומית.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261216030000 +0000" stop="20261216035500 +0000" channel="ONE.HD.il">
-    <title lang="he">פורמולה E</title>
-    <sub-title lang="he">מונאקו(ש.ח)</sub-title>
-    <desc lang="he">הרגעים הגדולים מתוך סיבוב 6 של פורמולה E - אליפות המרוצים החשמלית שמביאה אקשן למסלולים עירוניים ברחבי העולם. הפעם ממונאקו (צרפת).</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261216035500 +0000" stop="20261216040000 +0000" channel="ONE.HD.il">
-    <title lang="he">טאפסים</title>
-    <sub-title lang="he">מחזור 14(ש.ח)</sub-title>
-    <desc lang="he">טאפסים, מחזור 14 - מנות קטנות וטעימות של כדורגל ספרדי. הערוץ משודר גם באיכות HD לבעלי ממיר תומך.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261216040000 +0000" stop="20261216043000 +0000" channel="ONE.HD.il">
-    <title lang="he">מוביל 1 דה גריד - עונה 15</title>
-    <sub-title lang="he">פרק 3(ש.ח)</sub-title>
-    <desc lang="he">מגזין ספורט מוטורי.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261216043000 +0000" stop="20261216051500 +0000" channel="ONE.HD.il">
-    <title lang="he">ליגת ה-WSL: מאחורי הקלעים</title>
-    <sub-title lang="he">אוסטרליה(ש.ח)</sub-title>
-    <desc lang="he">מאחורי הקלעים גלישה מקצועית - 2026 Rip Curl Pro Bells Beach.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261216051500 +0000" stop="20261216071500 +0000" channel="ONE.HD.il">
-    <title lang="he">ל. ספרדית 2026/27</title>
-    <sub-title lang="he">אלצ'ה/סביליה(ש.ח)</sub-title>
-    <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: אלצ'ה מארחת את סביליה.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
-  </programme>
-  <programme start="20261216071500 +0000" stop="20261216074000 +0000" channel="ONE.HD.il">
+  <programme start="20261216070000 +0000" stop="20261216073000 +0000" channel="ONE.HD.il">
     <title lang="he">האבולוציה של הספורט</title>
     <sub-title lang="he">MMA(ש.ח)</sub-title>
     <desc lang="he">התוכנית מראה את התפתחות ספורט הקרב, כיצד האגרוף דעך ואומנויות הלחימה המשולבות עברו לקדמת הבמה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
-  <programme start="20261216074000 +0000" stop="20261216080000 +0000" channel="ONE.HD.il">
+  <programme start="20261216073000 +0000" stop="20261216074500 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">ולנסיה/ר. מדריד - תקציר מורחב(ש.ח)</sub-title>
     <desc lang="he">ריאל מדריד יצאה לפגרת הנבחרות עם עוד ניצחון משכנע, הפעם במסטאייה על ולנסיה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
-  <programme start="20261216080000 +0000" stop="20261216095500 +0000" channel="ONE.HD.il">
+  <programme start="20261216074500 +0000" stop="20261216092500 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">את. מדריד/ולנסיה(ש.ח)</sub-title>
     <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: אתלטיקו מדריד מארחת את ולנסיה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
-  <programme start="20261216095500 +0000" stop="20261216101500 +0000" channel="ONE.HD.il">
+  <programme start="20261216092500 +0000" stop="20261216095000 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">ר. מדריד/ס. ויגו - תקציר מורחב(ש.ח)</sub-title>
     <desc lang="he">ריאל מדריד הסתבכה בבית מול סלטה ויגו, קיליאן אמבפה החמיץ פנדל, אבל הפכה בזכות המחליף המנצח קרלוס אספי.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
-  <programme start="20261216101500 +0000" stop="20261216110000 +0000" channel="ONE.HD.il">
-    <title lang="he">ONE Podcasts - שיחת היום</title>
-    <sub-title lang="he">(ש.ח)</sub-title>
-    <desc lang="he">תוכנית הספורט שמביאה לכם את כל מה שחם - "שיחת היום" מארחת מדי פרק את כתבי וכתבות אתר ONE לשיחה פתוחה על האירועים המרכזיים שמסעירים את עולם הספורט. יחד עם גידי ליפקין, העורך הראשי של ONE.</desc>
+  <programme start="20261216095000 +0000" stop="20261216110000 +0000" channel="ONE.HD.il">
+    <title lang="he">ONE podcasts - בית"ר ירושלים</title>
+    <sub-title lang="he">המשחק נגד ה. ת</sub-title>
+    <desc lang="he">בית״ר ירושלים גוברת 0:1 על הפועל ת״א בטדי משער של נאנא אנטווי. גיא בן זיו, קובי מויאל ועידן ורד מסכמים בפודקאסט ONE את הניצחון, היכולת, אלמוג כהן והמאבק על האליפות.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261216110000 +0000" stop="20261216130500 +0000" channel="ONE.HD.il">
     <title lang="he">ישיר! ONE Podcasts - שיחת היום</title>
     <desc lang="he">תוכנית הספורט שמביאה לכם את כל מה שחם - "שיחת היום" מארחת מדי פרק את כתבי וכתבות אתר ONE לשיחה פתוחה על האירועים המרכזיים שמסעירים את עולם הספורט. יחד עם גידי ליפקין, העורך הראשי של ONE.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261216130500 +0000" stop="20261216133500 +0000" channel="ONE.HD.il">
     <title lang="he">תמונות ניצחון</title>
     <sub-title lang="he">דרק רדמונד(ש.ח)</sub-title>
     <desc lang="he">סדרת ה"אשס" בקריקט בין אנגליה לאוסטרליה ב-2005, והריצה המרגשת של דרק רדמונד בחצי הגמר של המקצה ל-400 מטרים בברצלונה 1992.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261216133500 +0000" stop="20261216140500 +0000" channel="ONE.HD.il">
     <title lang="he">תמונות ניצחון</title>
     <sub-title lang="he">בילי ג'ין קינג(ש.ח)</sub-title>
     <desc lang="he">רגעים היסטוריים מעולם הספורט, והפעם, הקרב הראשון בין טייסון פיורי לדאונטיי ויילדר על תואר האלוף במשקל כבד, והמורשת של בילי ג'ין קינג.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
-  <programme start="20261216140500 +0000" stop="20261216160000 +0000" channel="ONE.HD.il">
+  <programme start="20261216140500 +0000" stop="20261216155000 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">ר. בטיס/ר. סנטנדר(ש.ח)</sub-title>
     <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: ריאל בטיס מארחת את ראסינג סנטנדר.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
-  <programme start="20261216160000 +0000" stop="20261216162500 +0000" channel="ONE.HD.il">
+  <programme start="20261216155000 +0000" stop="20261216161500 +0000" channel="ONE.HD.il">
     <title lang="he">האבולוציה של הספורט</title>
     <sub-title lang="he">שידורי הכדורגל(ש.ח)</sub-title>
     <desc lang="he">התוכנית מראה כיצד התפתחו שידורי הכדורגל והאופן שבו אוהדים צורכים כדורגל.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
+  </programme>
+  <programme start="20261216161500 +0000" stop="20261216162500 +0000" channel="ONE.HD.il">
+    <title lang="he">טאפסים</title>
+    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
+    <desc lang="he">מנות קטנות וטעימות של כדורגל ספרדי.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261216162500 +0000" stop="20261216170500 +0000" channel="ONE.HD.il">
     <title lang="he">המיטב בלה ליגה</title>
     <sub-title lang="he">מחזור 16</sub-title>
     <desc lang="he">התקצירים והארועים מהמחזור ה- 16 של הליגה הספרדית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
-  <programme start="20261216170500 +0000" stop="20261216190000 +0000" channel="ONE.HD.il">
+  <programme start="20261216170500 +0000" stop="20261216185000 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">ר. מדריד/אוססונה(ש.ח)</sub-title>
     <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: ריאל מדריד מארחת את אוססונה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
+  </programme>
+  <programme start="20261216185000 +0000" stop="20261216190000 +0000" channel="ONE.HD.il">
+    <title lang="he">טאפסים</title>
+    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
+    <desc lang="he">מנות קטנות וטעימות של כדורגל ספרדי.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261216190000 +0000" stop="20261216200000 +0000" channel="ONE.HD.il">
     <title lang="he">גביע הקינגס - איטליה 26/27</title>
     <sub-title lang="he">סירקיוס/די-פאוור(ש.ח)</sub-title>
     <desc lang="he">גביע הקינגס באיטליה 2026/27. טורניר כדורגל ייחודי של קינגס ליג, בהשתתפות 12 קבוצות המחולקות לשני בתים. המשחקים נערכים בפורמט של כדורגל 7 על 7 , עם חוקים מיוחדים, הפתעות ומהלכים בלתי צפויים.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
-  <programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="ONE.HD.il">
+  <programme start="20261216200000 +0000" stop="20261216214500 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">מלאגה/ברצלונה(ש.ח)</sub-title>
     <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: מלאגה מארחת את ברצלונה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d4ea3050c58f49c7a59a3c41c09116d4/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
+  </programme>
+  <programme start="20261216214500 +0000" stop="20261216220000 +0000" channel="ONE.HD.il">
+    <title lang="he">ל. ספרדית 2026/27</title>
+    <sub-title lang="he">את. בילבאו/ר. מדריד - תקציר מורחב(ש.ח)</sub-title>
+    <desc lang="he">ריאל מדריד המשיכה לאכזב ולהתרחק מברצלונה, הפעם סיימה ב-1-1 בלבד מול אתלטיק בילבאו.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261216220000 +0000" stop="20261216225000 +0000" channel="ONE.HD.il">
     <title lang="he">אליפות העולם בפוקר 2025</title>
     <sub-title lang="he">פרק 2(ש.ח)</sub-title>
     <desc lang="he">אליפות העולם בפוקר 2025: הארוע המרכזי - השחקנים מתחילים את הטורניר הגדול בעולם רק אחד יקח את הפרס הגדול.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261216225000 +0000" stop="20261216234000 +0000" channel="ONE.HD.il">
     <title lang="he">אליפות העולם בפוקר 2025</title>
     <sub-title lang="he">פרק 3(ש.ח)</sub-title>
     <desc lang="he">אליפות העולם בפוקר 2025: הארוע המרכזי - השחקנים מתחילים את הטורניר הגדול בעולם רק אחד יקח את הפרס הגדול.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261216234000 +0000" stop="20261216235500 +0000" channel="ONE.HD.il">
     <title lang="he">טאפסים</title>
     <sub-title lang="he">מחזור 14(ש.ח)</sub-title>
     <desc lang="he">טאפסים, מחזור 14 - מנות קטנות וטעימות של כדורגל ספרדי. הערוץ משודר גם באיכות HD לבעלי ממיר תומך.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261216235500 +0000" stop="20261217020000 +0000" channel="ONE.HD.il">
     <title lang="he">ישיר! כדורסל מכללות 2026/27</title>
     <sub-title lang="he">אלבמה/ד. פלורידה</sub-title>
     <desc lang="he">כדורסל מכללות 2026/27: אלבמה נגד דרום פלורידה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
-  <programme start="20261217020000 +0000" stop="20261217040000 +0000" channel="ONE.HD.il">
+  <programme start="20261217020000 +0000" stop="20261217034000 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">אלצ'ה/סביליה(ש.ח)</sub-title>
     <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: אלצ'ה מארחת את סביליה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
+  </programme>
+  <programme start="20261217034000 +0000" stop="20261217040000 +0000" channel="ONE.HD.il">
+    <title lang="he">ל. ספרדית 2026/27</title>
+    <sub-title lang="he">מלאגה/ברצלונה - תקציר מורחב(ש.ח)</sub-title>
+    <desc lang="he">ברצלונה המשיכה לדהור לפסגת הטבלה, והפעם עם 6-0 על האחרונה בטבלה מלאגה.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217040000 +0000" stop="20261217043000 +0000" channel="ONE.HD.il">
     <title lang="he">האבולוציה של הספורט</title>
     <sub-title lang="he">קאנו(ש.ח)</sub-title>
     <desc lang="he">התוכנית מראה כיצד התפתח לאורך השנים הספורט האולימפי של חתירה בסירת קאנו.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217043000 +0000" stop="20261217063000 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">ר. בטיס/ר. סנטנדר(ש.ח)</sub-title>
     <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: ריאל בטיס מארחת את ראסינג סנטנדר.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217063000 +0000" stop="20261217075000 +0000" channel="ONE.HD.il">
     <title lang="he">דוקו 30 על 30</title>
     <sub-title lang="he">אני פה רק בשביל הבלאגן(ש.ח)</sub-title>
     <desc lang="he">לאחר הפסדה של קבוצת ונקובר "קנאקס" במשחק מספר שבע בגביע סטנלי, פרצו מהומות של אוהדי הקבוצה. לראשונה השתמשו ברשתות החברתיות כדי לזהות אותם ולעשות להם ביוש פומבי.</desc>
     <category lang="he">תעודה טבע ופנאי</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217075000 +0000" stop="20261217081500 +0000" channel="ONE.HD.il">
     <title lang="he">חיים רק פעם אחת</title>
     <sub-title lang="he">אופני הרים(ש.ח)</sub-title>
     <desc lang="he">הפרק מציג שני אירועים בין לאומיים מרהיבים המשלבים מהירות, סיבולת, מיומנות ונופים עוצרי נשימה. החלק הראשון מתעד את מרוץ אופני ההרים אנדורה אפיק 2026, והחלק השני מתמקד בפרויקט אקס 2026 בשווייץ ועוד.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217081500 +0000" stop="20261217091000 +0000" channel="ONE.HD.il">
     <title lang="he">ברלוסקוני: קללת הניצחון</title>
     <sub-title lang="he">3. פורצה ברלוסקוני(ש.ח)</sub-title>
     <desc lang="he">הפרק סוקר את ההצלחות של ברלוסקוני בזירה הפוליטית ובזירה הספורטיבית, אבל גם את הירידה והסוף של שתיהן.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217091000 +0000" stop="20261217094500 +0000" channel="ONE.HD.il">
     <title lang="he">המיטב בלה ליגה</title>
     <sub-title lang="he">מחזור 16(ש.ח)</sub-title>
     <desc lang="he">התקצירים והארועים מהמחזור ה- 16 של הליגה הספרדית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217094500 +0000" stop="20261217120000 +0000" channel="ONE.HD.il">
     <title lang="he">ישיר! ליגת התיכונים בכדורסל 2026/27</title>
     <sub-title lang="he">תיכון חדש ת</sub-title>
     <desc lang="he">ליגת התיכונים בכדורסל 2026/27: תיכון חדש תל אביב נגד שמעון בן צבי גבעתיים.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217120000 +0000" stop="20261217131000 +0000" channel="ONE.HD.il">
     <title lang="he">ישיר! ONE Podcasts - שיחת היום</title>
     <desc lang="he">תוכנית הספורט שמביאה לכם את כל מה שחם - "שיחת היום" מארחת מדי פרק את כתבי וכתבות אתר ONE לשיחה פתוחה על האירועים המרכזיים שמסעירים את עולם הספורט. יחד עם גידי ליפקין, העורך הראשי של ONE.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217131000 +0000" stop="20261217140500 +0000" channel="ONE.HD.il">
     <title lang="he">ברלוסקוני: קללת הניצחון</title>
     <sub-title lang="he">2. המגרש הפוליטי(ש.ח)</sub-title>
     <desc lang="he">סילביו ברלוסקוני מחליט לעבור ממגרש הכדורגל למגרש הפוליטי ומפתיע את כולם כשהוא נבחר לראשות הממשלה. מהר מאוד הוא מגלה שמה שעובד בכדורגל לא עובד בפוליטיקה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217140500 +0000" stop="20261217141000 +0000" channel="ONE.HD.il">
     <title lang="he">טאפסים</title>
     <sub-title lang="he">מחזור 13(ש.ח)</sub-title>
     <desc lang="he">טאפסים, מחזור 13 - מנות קטנות וטעימות של כדורגל ספרדי.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217141000 +0000" stop="20261217141500 +0000" channel="ONE.HD.il">
     <title lang="he">טאפסים</title>
     <sub-title lang="he">מחזור 14(ש.ח)</sub-title>
     <desc lang="he">טאפסים, מחזור 14 - מנות קטנות וטעימות של כדורגל ספרדי. הערוץ משודר גם באיכות HD לבעלי ממיר תומך.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217141500 +0000" stop="20261217161500 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">ר. מדריד/אוססונה(ש.ח)</sub-title>
     <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: ריאל מדריד מארחת את אוססונה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217161500 +0000" stop="20261217170000 +0000" channel="ONE.HD.il">
     <title lang="he">ONE Podcasts - שיחת היום</title>
     <sub-title lang="he">(ש.ח)</sub-title>
     <desc lang="he">תוכנית הספורט שמביאה לכם את כל מה שחם - "שיחת היום" מארחת מדי פרק את כתבי וכתבות אתר ONE לשיחה פתוחה על האירועים המרכזיים שמסעירים את עולם הספורט. יחד עם גידי ליפקין, העורך הראשי של ONE.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217170000 +0000" stop="20261217174000 +0000" channel="ONE.HD.il">
     <title lang="he">המיטב בלה ליגה</title>
     <sub-title lang="he">מחזור 16(ש.ח)</sub-title>
     <desc lang="he">התקצירים והארועים מהמחזור ה- 16 של הליגה הספרדית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217174000 +0000" stop="20261217194000 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">מלאגה/ברצלונה(ש.ח)</sub-title>
     <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: מלאגה מארחת את ברצלונה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217194000 +0000" stop="20261217200500 +0000" channel="ONE.HD.il">
     <title lang="he">מעבר למגרש</title>
     <sub-title lang="he">נהואל טנאגליה(ש.ח)</sub-title>
     <desc lang="he">נהואל טנאגליה, שחקנה הארגנטינאי של דפורטיבו אלאבס, מספר על דרכו במועדון, הרגעים הבלתי נשכחים על המגרש והקשר המיוחד שרקם עם האוהדים, העיר ויטוריה והתרבות המקומית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217200500 +0000" stop="20261217220000 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">את. מדריד/ולנסיה(ש.ח)</sub-title>
     <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: אתלטיקו מדריד מארחת את ולנסיה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0a431f17057140949338a96cca48a8dd/version/0" />
   </programme>
   <programme start="20261217220000 +0000" stop="20261217224000 +0000" channel="ONE.HD.il">
     <title lang="he">המיטב בלה ליגה</title>
     <sub-title lang="he">מחזור 16(ש.ח)</sub-title>
     <desc lang="he">התקצירים והארועים מהמחזור ה- 16 של הליגה הספרדית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261217224000 +0000" stop="20261217225500 +0000" channel="ONE.HD.il">
     <title lang="he">הדרך לליגה</title>
     <sub-title lang="he">אוראל מנגאלה(ש.ח)</sub-title>
     <desc lang="he">הקשר הבלגי אוראל מנגאלה מעניק הצצה אל מאחורי הקלעים של ימיו הראשונים בחטאפה, מספר על שגרת האימונים, החיבור לאוהדים, ההתמודדות עם פציעה והגשמת החלום לשחק בליגה הספרדית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261217225500 +0000" stop="20261218010500 +0000" channel="ONE.HD.il">
     <title lang="he">ישיר! כדורסל מכללות 2026/27</title>
     <sub-title lang="he">אילינוי סטייט/מאריי סטייט</sub-title>
     <desc lang="he">כדורסל מכללות 2026/27: אילינוי סטייט נגד מאריי סטייט.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261218010500 +0000" stop="20261218015000 +0000" channel="ONE.HD.il">
     <title lang="he">אליפות העולם בפוקר 2025</title>
     <sub-title lang="he">פרק 9(ש.ח)</sub-title>
     <desc lang="he">אליפות העולם בפוקר 2025 - הארוע המרכזי - השחקנים מתחילים את הטורניר הגדול בעולם רק אחד יקח את הפרס הגדול.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261218015000 +0000" stop="20261218024000 +0000" channel="ONE.HD.il">
     <title lang="he">אליפות העולם בפוקר 2025</title>
     <sub-title lang="he">פרק 10(ש.ח)</sub-title>
     <desc lang="he">אליפות העולם בפוקר 2025 - הארוע המרכזי - השחקנים מתחילים את הטורניר הגדול בעולם רק אחד יקח את הפרס הגדול.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261218024000 +0000" stop="20261218025500 +0000" channel="ONE.HD.il">
     <title lang="he">ל. ספרדית 2026/27</title>
     <sub-title lang="he">ד. אה קורוניה/ברצלונה - תקציר מורחב(ש.ח)</sub-title>
     <desc lang="he">ברצלונה ניצלה את ההפסד של ריאל מדריד והתרחקה ממנה עם ניצחון משכנע בריאסור של דפורטיבו אה קורוניה, בזכות שלושער של ראפיניה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261218025500 +0000" stop="20261218035500 +0000" channel="ONE.HD.il">
     <title lang="he">דוקו 30 על 30</title>
     <sub-title lang="he">הריקוד האחרון: פרק 2(ש.ח)</sub-title>
     <desc lang="he">סקוטי פיפן מתחיל להתמרמר על הגמול הכספי שהוא מקבל למרות התרומה העצומה שלו וקובע ניתוח בכוונה, כך שההחלמה תהיה בתחילת העונה והקבוצה תנסה להמשיך בלעדיו. נוסף לכך, ממשיכים להציג את סיפור חייו של מייקל.</desc>
     <category lang="he">תעודה טבע ופנאי</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261218035500 +0000" stop="20261218040000 +0000" channel="ONE.HD.il">
     <title lang="he">טאפסים</title>
     <sub-title lang="he">מחזור 14(ש.ח)</sub-title>
     <desc lang="he">טאפסים, מחזור 14 - מנות קטנות וטעימות של כדורגל ספרדי. הערוץ משודר גם באיכות HD לבעלי ממיר תומך.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261218040000 +0000" stop="20261218045000 +0000" channel="ONE.HD.il">
     <title lang="he">ליגת ה-WSL: מאחורי הקלעים</title>
     <sub-title lang="he">אוסטרליה(ש.ח)</sub-title>
     <desc lang="he">מאחורי הקלעים גלישה מקצועית - 2026 Rip Curl Pro Bells Beach.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261218045000 +0000" stop="20261218045500 +0000" channel="ONE.HD.il">
     <title lang="he">טאפסים</title>
     <sub-title lang="he">מחזור 13(ש.ח)</sub-title>
     <desc lang="he">טאפסים, מחזור 13 - מנות קטנות וטעימות של כדורגל ספרדי.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261218045500 +0000" stop="20261218052000 +0000" channel="ONE.HD.il">
     <title lang="he">50 שנים של ספורט</title>
     <sub-title lang="he">2024(ש.ח)</sub-title>
     <desc lang="he">האירועים המרכזיים משנת 2024 בעולם הספורט: הספורטאים הבולטים מאולימפיאדת פריז, ההצלחות של נבחרת ארגנטינה וספרד בכדורגל והשינויים שחלו בכדורסל הנשים בזכות קייטלין קלארק.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/6584269f9fa64d8ebdba5ef50383aec7/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215075600 +0000" stop="20261215085000 +0000" channel="ONE2.HD.il">
-    <title lang="he">פורמולה E</title>
-    <sub-title lang="he">מונאקו(ש.ח)</sub-title>
-    <desc lang="he">הרגעים הגדולים מתוך סיבוב 6 של פורמולה E - אליפות המרוצים החשמלית שמביאה אקשן למסלולים עירוניים ברחבי העולם. הפעם ממונאקו (צרפת).</desc>
+  <programme start="20261218052000 +0000" stop="20261218060000 +0000" channel="ONE.HD.il">
+    <title lang="he">המיטב בלה ליגה</title>
+    <sub-title lang="he">מחזור 16(ש.ח)</sub-title>
+    <desc lang="he">התקצירים והארועים מהמחזור ה- 16 של הליגה הספרדית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215085000 +0000" stop="20261215092000 +0000" channel="ONE2.HD.il">
-    <title lang="he">מסע בעולם הכדורגל</title>
-    <sub-title lang="he">פניני(ש.ח)</sub-title>
-    <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
+  <programme start="20261218060000 +0000" stop="20261218065500 +0000" channel="ONE.HD.il">
+    <title lang="he">ברלוסקוני: קללת הניצחון</title>
+    <sub-title lang="he">1. רכישת מילאן(ש.ח)</sub-title>
+    <desc lang="he">סילביו ברלוסקוני רוכש את מילאן, הקבוצה שאהד בילדותו, ומביא אותה לפסגת איטליה ואירופה. במקביל, הוא מפתח שאיפות פוליטיות ולוטש עיניים לתפקיד החשוב ביותר באיטליה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215092000 +0000" stop="20261215095200 +0000" channel="ONE2.HD.il">
-    <title lang="he">פול אימפקט</title>
-    <sub-title lang="he">מחזור 14(ש.ח)</sub-title>
-    <desc lang="he">כדורגל. מחזור 14: תיעוד בלעדי של כל הרגעים המרגשים והמפתיעים שאסור לכם לפספס במחזור ה-14 בליגה האיטלקית.</desc>
+  <programme start="20261218065500 +0000" stop="20261218075000 +0000" channel="ONE.HD.il">
+    <title lang="he">ברלוסקוני: קללת הניצחון</title>
+    <sub-title lang="he">2. המגרש הפוליטי(ש.ח)</sub-title>
+    <desc lang="he">סילביו ברלוסקוני מחליט לעבור ממגרש הכדורגל למגרש הפוליטי ומפתיע את כולם כשהוא נבחר לראשות הממשלה. מהר מאוד הוא מגלה שמה שעובד בכדורגל לא עובד בפוליטיקה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215095200 +0000" stop="20261215100900 +0000" channel="ONE2.HD.il">
-    <title lang="he">תוצרת איטליה</title>
-    <sub-title lang="he">קרמונזה(ש.ח)</sub-title>
-    <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
+  <programme start="20261218075000 +0000" stop="20261218081000 +0000" channel="ONE.HD.il">
+    <title lang="he">ל. ספרדית 2026/27</title>
+    <sub-title lang="he">ר. סנטנדר/ר. מדריד - תקציר מורחב(ש.ח)</sub-title>
+    <desc lang="he">ריאל מדריד המשיכה בתקופה הטובה שלה אחרי הניצחון בקלאסיקו, כשהביסה את ראסינג סנטאנדר בעוד משחק גדול של יאן דיומנדה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215100900 +0000" stop="20261215115700 +0000" channel="ONE2.HD.il">
-    <title lang="he">ל. איטלקית 2026/27</title>
-    <sub-title lang="he">אודינזה/פרוזינונה(ש.ח)</sub-title>
-    <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: אודינזה מארחת את פרוזינונה.</desc>
+  <programme start="20261218081000 +0000" stop="20261218101000 +0000" channel="ONE.HD.il">
+    <title lang="he">ל. ספרדית 2026/27</title>
+    <sub-title lang="he">אלצ'ה/סביליה(ש.ח)</sub-title>
+    <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: אלצ'ה מארחת את סביליה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215115700 +0000" stop="20261215134200 +0000" channel="ONE2.HD.il">
-    <title lang="he">ל. איטלקית 2026/27</title>
-    <sub-title lang="he">קליארי/ונציה(ש.ח)</sub-title>
-    <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: קליארי מארחת את ונציה.</desc>
+  <programme start="20261218101000 +0000" stop="20261218105500 +0000" channel="ONE.HD.il">
+    <title lang="he">ONE Podcasts - שיחת היום</title>
+    <sub-title lang="he">(ש.ח)</sub-title>
+    <desc lang="he">תוכנית הספורט שמביאה לכם את כל מה שחם - "שיחת היום" מארחת מדי פרק את כתבי וכתבות אתר ONE לשיחה פתוחה על האירועים המרכזיים שמסעירים את עולם הספורט. יחד עם גידי ליפקין, העורך הראשי של ONE.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215134200 +0000" stop="20261215141300 +0000" channel="ONE2.HD.il">
-    <title lang="he">מסע בעולם הכדורגל</title>
-    <sub-title lang="he">פניני(ש.ח)</sub-title>
-    <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
-    <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+  <programme start="20261218105500 +0000" stop="20261218115000 +0000" channel="ONE.HD.il">
+    <title lang="he">דוקו 30 על 30</title>
+    <sub-title lang="he">קלטת הביצועים הגדולה(ש.ח)</sub-title>
+    <desc lang="he">בסוף שנות ה-90 צירוף נסיבות הביא את כדורסל הרחוב של ניו יורק למיינסטרים של אמריקה, והכול בזכות שילוב מנצח של מוזיקת היפ הופ ומהלכי כדורסל שלא מהעולם הזה. הסרט נזכר בגיבורים של הטרנד ההוא.</desc>
+    <category lang="he">תעודה טבע ופנאי</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215141300 +0000" stop="20261215142900 +0000" channel="ONE2.HD.il">
-    <title lang="he">תוצרת איטליה</title>
-    <sub-title lang="he">רומא(ש.ח)</sub-title>
-    <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
+  <programme start="20261218115000 +0000" stop="20261218124500 +0000" channel="ONE.HD.il">
+    <title lang="he">הממלכה</title>
+    <sub-title lang="he">פרק 1(ש.ח)</sub-title>
+    <desc lang="he">הניסיון של קנזס סיטי "צ'יפס" לעשות היסטוריה ולהיות הקבוצה המקצוענית הראשונה שתזכה באליפות שלישית ברצף. הפרק מתחקה אחר הקמת הקבוצה שהייתה התרסה כלפי האן-אף-אל.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215142900 +0000" stop="20261215161600 +0000" channel="ONE2.HD.il">
-    <title lang="he">ל. איטלקית 2026/27</title>
-    <sub-title lang="he">אינטר/טורינו(ש.ח)</sub-title>
-    <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: אינטר מארחת את טורינו.</desc>
+  <programme start="20261218124500 +0000" stop="20261218144000 +0000" channel="ONE.HD.il">
+    <title lang="he">ליגת התיכונים בכדורסל 2026/27</title>
+    <sub-title lang="he">תיכון חדש ת</sub-title>
+    <desc lang="he">ליגת התיכונים בכדורסל 2026/27: תיכון חדש תל אביב נגד שמעון בן צבי גבעתיים.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215161600 +0000" stop="20261215164200 +0000" channel="ONE2.HD.il">
-    <title lang="he">המיטב בסרייה A</title>
-    <sub-title lang="he">מחזור 15</sub-title>
-    <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
+  <programme start="20261218144000 +0000" stop="20261218151000 +0000" channel="ONE.HD.il">
+    <title lang="he">סודות המסלול</title>
+    <sub-title lang="he">פרק 3(ש.ח)</sub-title>
+    <desc lang="he">התוכנית עוקבת אחר השיפוץ המקיף של מסלול הגולף המוניציפלי הוותיק "הערוגה" באוגוסטה שבג'ורג'יה ומתארת את ההיסטוריה ואת המורשת של האתר.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215164200 +0000" stop="20261215182800 +0000" channel="ONE2.HD.il">
-    <title lang="he">ל. איטלקית 2026/27</title>
-    <sub-title lang="he">לאציו/רומא(ש.ח)</sub-title>
-    <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: לאציו מארחת את רומא.</desc>
+  <programme start="20261218151000 +0000" stop="20261218170000 +0000" channel="ONE.HD.il">
+    <title lang="he">ל. ספרדית 2026/27</title>
+    <sub-title lang="he">את. מדריד/ולנסיה(ש.ח)</sub-title>
+    <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: אתלטיקו מדריד מארחת את ולנסיה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215182800 +0000" stop="20261215201300 +0000" channel="ONE2.HD.il">
-    <title lang="he">ל. איטלקית 2026/27</title>
-    <sub-title lang="he">יובנטוס/מונצה(ש.ח)</sub-title>
-    <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: יובנטוס מארחת את מונצה.</desc>
+  <programme start="20261218170000 +0000" stop="20261218172500 +0000" channel="ONE.HD.il">
+    <title lang="he">האבולוציה של הספורט</title>
+    <sub-title lang="he">היאנקיז(ש.ח)</sub-title>
+    <desc lang="he">התוכנית מראה כיצד התפתח לאורך השנים מועדון הבייסבול הגדול של הניו יורק "יאנקיז".</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215201300 +0000" stop="20261215203800 +0000" channel="ONE2.HD.il">
-    <title lang="he">המיטב בסרייה A</title>
-    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
-    <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
+  <programme start="20261218172500 +0000" stop="20261218180000 +0000" channel="ONE.HD.il">
+    <title lang="he">מגזין הכנה למחזור בלה ליגה</title>
+    <sub-title lang="he">מחזור 17</sub-title>
+    <desc lang="he">תכנית הכנה לקראת המחזור ה-17, עם כתבות, ראיונות, וכל מה שצריך לדעת לקראת המשחקים.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215203800 +0000" stop="20261215205100 +0000" channel="ONE2.HD.il">
-    <title lang="he">תוצרת איטליה</title>
-    <sub-title lang="he">אטאלנטה(ש.ח)</sub-title>
-    <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
+  <programme start="20261218180000 +0000" stop="20261218200000 +0000" channel="ONE.HD.il">
+    <title lang="he">ל. ספרדית 2026/27</title>
+    <sub-title lang="he">ר. מדריד/אוססונה(ש.ח)</sub-title>
+    <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: ריאל מדריד מארחת את אוססונה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215205100 +0000" stop="20261215223600 +0000" channel="ONE2.HD.il">
-    <title lang="he">ל. איטלקית 2026/27</title>
-    <sub-title lang="he">נאפולי/מילאן(ש.ח)</sub-title>
-    <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: נאפולי מארחת את מילאן.</desc>
+  <programme start="20261218200000 +0000" stop="20261218220000 +0000" channel="ONE.HD.il">
+    <title lang="he">ל. ספרדית 2026/27</title>
+    <sub-title lang="he">מלאגה/ברצלונה(ש.ח)</sub-title>
+    <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: מלאגה מארחת את ברצלונה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261215223600 +0000" stop="20261216002600 +0000" channel="ONE2.HD.il">
-    <title lang="he">גביע ברזילאי 2026/27</title>
-    <sub-title lang="he">גמר: גרמיו/פלמיירס(ש.ח)</sub-title>
-    <desc lang="he">גביע ברזילאי 2026/27, משחק הגמר: גרמיו מארחת את פלמיירס.</desc>
+  <programme start="20261218220000 +0000" stop="20261218235500 +0000" channel="ONE.HD.il">
+    <title lang="he">כדורסל מכללות 2026/27</title>
+    <sub-title lang="he">אלבמה/ד. פלורידה(ש.ח)</sub-title>
+    <desc lang="he">כדורסל מכללות 2026/27: אלבמה נגד דרום פלורידה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261216002600 +0000" stop="20261216005200 +0000" channel="ONE2.HD.il">
-    <title lang="he">המיטב בסרייה A</title>
-    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
-    <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
+  <programme start="20261218235500 +0000" stop="20261219001500 +0000" channel="ONE.HD.il">
+    <title lang="he">ל. ספרדית 2026/27</title>
+    <sub-title lang="he">ר. מדריד/ד. אלאבס - תקציר מורחב(ש.ח)</sub-title>
+    <desc lang="he">תקצירים מורחבים 2026/27: ריאל מדריד - דפורטיבו אלאבס.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261216005200 +0000" stop="20261216014600 +0000" channel="ONE2.HD.il">
-    <title lang="he">פורמולה E</title>
-    <sub-title lang="he">מיאמי(ש.ח)</sub-title>
-    <desc lang="he">הרגעים הגדולים מתוך סיבוב 3 של פורמולה E - אליפות המרוצים החשמלית שמביאה אקשן למסלולים עירוניים ברחבי העולם. הפעם ממיאמי.</desc>
+  <programme start="20261219001500 +0000" stop="20261219010500 +0000" channel="ONE.HD.il">
+    <title lang="he">אליפות העולם בפוקר 2025</title>
+    <sub-title lang="he">פרק 12(ש.ח)</sub-title>
+    <desc lang="he">אליפות העולם בפוקר 2025 - הארוע המרכזי - השחקנים מתחילים את הטורניר הגדול בעולם רק אחד יקח את הפרס הגדול.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261216014600 +0000" stop="20261216020000 +0000" channel="ONE2.HD.il">
-    <title lang="he">תוצרת איטליה</title>
-    <sub-title lang="he">גנואה(ש.ח)</sub-title>
-    <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
+  <programme start="20261219010500 +0000" stop="20261219015500 +0000" channel="ONE.HD.il">
+    <title lang="he">אליפות העולם בפוקר 2025</title>
+    <sub-title lang="he">פרק 13(ש.ח)</sub-title>
+    <desc lang="he">אליפות העולם בפוקר 2025 - הארוע המרכזי - השחקנים מתחילים את הטורניר הגדול בעולם רק אחד יקח את הפרס הגדול.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261216020000 +0000" stop="20261216030100 +0000" channel="ONE2.HD.il">
-    <title lang="he">פורמולה E</title>
-    <sub-title lang="he">מונאקו(ש.ח)</sub-title>
-    <desc lang="he">הרגעים הגדולים מתוך סיבוב 6 של פורמולה E - אליפות המרוצים החשמלית שמביאה אקשן למסלולים עירוניים ברחבי העולם. הפעם ממונאקו (צרפת).</desc>
+  <programme start="20261219015500 +0000" stop="20261219024500 +0000" channel="ONE.HD.il">
+    <title lang="he">אליפות העולם בפוקר 2025</title>
+    <sub-title lang="he">פרק 14(ש.ח)</sub-title>
+    <desc lang="he">אליפות העולם בפוקר 2025 - הארוע המרכזי - השחקנים מתחילים את הטורניר הגדול בעולם רק אחד יקח את הפרס הגדול.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261216030100 +0000" stop="20261216033100 +0000" channel="ONE2.HD.il">
-    <title lang="he">מסע בעולם הכדורגל</title>
-    <sub-title lang="he">פניני(ש.ח)</sub-title>
-    <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
+  <programme start="20261219024500 +0000" stop="20261219033000 +0000" channel="ONE.HD.il">
+    <title lang="he">אליפות העולם בפוקר 2025</title>
+    <sub-title lang="he">פרק 15(ש.ח)</sub-title>
+    <desc lang="he">אליפות העולם בפוקר 2025 - הארוע המרכזי - השחקנים מתחילים את הטורניר הגדול בעולם רק אחד יקח את הפרס הגדול.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261216033100 +0000" stop="20261216040000 +0000" channel="ONE2.HD.il">
-    <title lang="he">המיטב בסרייה A</title>
-    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
-    <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
+  <programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="ONE.HD.il">
+    <title lang="he">מגזין הכנה למחזור בלה ליגה</title>
+    <sub-title lang="he">מחזור 17(ש.ח)</sub-title>
+    <desc lang="he">תכנית הכנה לקראת המחזור ה-17, עם כתבות, ראיונות, וכל מה שצריך לדעת לקראת המשחקים.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
-  <programme start="20261216040000 +0000" stop="20261216070300 +0000" channel="ONE2.HD.il">
-    <title lang="he">One Championship</title>
-    <sub-title lang="he">אירוע 173(ש.ח)</sub-title>
-    <desc lang="he">אומנויות לחימה - אירוע קרבות של ארגון הלחימה הגדול בעולם One Championship.</desc>
+  <programme start="20261219040000 +0000" stop="20261219055500 +0000" channel="ONE.HD.il">
+    <title lang="he">ל. ספרדית 2026/27</title>
+    <sub-title lang="he">מלאגה/ברצלונה(ש.ח)</sub-title>
+    <desc lang="he">ליגה ספרדית 2026/27, מחזור 16: מלאגה מארחת את ברצלונה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5a857455660c46ed9264d437fe60ab4c/version/0" />
   </programme>
   <programme start="20261216070300 +0000" stop="20261216075900 +0000" channel="ONE2.HD.il">
     <title lang="he">פורמולה E</title>
     <sub-title lang="he">ברלין(ש.ח)</sub-title>
     <desc lang="he">הרגעים הגדולים מתוך סיבוב 6 של פורמולה E- אליפות המרוצים החשמלית שמביאה אקשן למסלולים עירוניים ברחבי העולם. הפעם מברלין (גרמניה).</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216075900 +0000" stop="20261216094400 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">אודינזה/פרוזינונה(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: אודינזה מארחת את פרוזינונה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216094400 +0000" stop="20261216100800 +0000" channel="ONE2.HD.il">
     <title lang="he">המיטב בסרייה A</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216100800 +0000" stop="20261216115700 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">קליארי/ונציה(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: קליארי מארחת את ונציה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216115700 +0000" stop="20261216121000 +0000" channel="ONE2.HD.il">
     <title lang="he">תוצרת איטליה</title>
     <sub-title lang="he">לצ'ה(ש.ח)</sub-title>
     <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216121000 +0000" stop="20261216123800 +0000" channel="ONE2.HD.il">
     <title lang="he">המיטב בסרייה A</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216123800 +0000" stop="20261216142500 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">יובנטוס/מונצה(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: יובנטוס מארחת את מונצה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216142500 +0000" stop="20261216145600 +0000" channel="ONE2.HD.il">
     <title lang="he">מסע בעולם הכדורגל</title>
     <sub-title lang="he">פניני(ש.ח)</sub-title>
     <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216145600 +0000" stop="20261216164300 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">לאציו/רומא(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: לאציו מארחת את רומא.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216164300 +0000" stop="20261216171100 +0000" channel="ONE2.HD.il">
     <title lang="he">המיטב בסרייה A</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216171100 +0000" stop="20261216185700 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">נאפולי/מילאן(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: נאפולי מארחת את מילאן.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216185700 +0000" stop="20261216192800 +0000" channel="ONE2.HD.il">
     <title lang="he">מסע בעולם הכדורגל</title>
     <sub-title lang="he">פניני(ש.ח)</sub-title>
     <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216192800 +0000" stop="20261216200000 +0000" channel="ONE2.HD.il">
     <title lang="he">פול אימפקט</title>
     <sub-title lang="he">מחזור 14(ש.ח)</sub-title>
     <desc lang="he">כדורגל. מחזור 14: תיעוד בלעדי של כל הרגעים המרגשים והמפתיעים שאסור לכם לפספס במחזור ה-14 בליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216200000 +0000" stop="20261216214700 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">קומו/בולוניה(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: קומו מארחת את בולוניה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216214700 +0000" stop="20261216233300 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">אינטר/טורינו(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: אינטר מארחת את טורינו.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216233300 +0000" stop="20261216235900 +0000" channel="ONE2.HD.il">
     <title lang="he">המיטב בסרייה A</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261216235900 +0000" stop="20261217001400 +0000" channel="ONE2.HD.il">
     <title lang="he">תוצרת איטליה</title>
     <sub-title lang="he">גנואה(ש.ח)</sub-title>
     <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217001400 +0000" stop="20261217004400 +0000" channel="ONE2.HD.il">
     <title lang="he">מסע בעולם הכדורגל</title>
     <sub-title lang="he">פניני(ש.ח)</sub-title>
     <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217004400 +0000" stop="20261217011400 +0000" channel="ONE2.HD.il">
     <title lang="he">פול אימפקט</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">כדורגל. מחזור 15. תיעוד בלעדי של כל הרגעים המרגשים והמפתיעים שאסור לכם לפספס במחזור ה-15 בליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217011400 +0000" stop="20261217021400 +0000" channel="ONE2.HD.il">
     <title lang="he">פורמולה E</title>
     <sub-title lang="he">מדריד(ש.ח)</sub-title>
     <desc lang="he">הרגעים הגדולים מתוך סיבוב 6 של פורמולה E- אליפות המרוצים החשמלית שמביאה אקשן למסלולים עירוניים ברחבי העולם. הפעם ממדריד (ספרד).</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217021400 +0000" stop="20261217040000 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">לצ'ה/ססואולו(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: לצ'ה מארחת את ססואולו.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217040000 +0000" stop="20261217065000 +0000" channel="ONE2.HD.il">
     <title lang="he">One Championship</title>
     <sub-title lang="he">אירוע 180(ש.ח)</sub-title>
     <desc lang="he">אומנויות לחימה. אירוע קרבות של ארגון הלחימה הגדול בעולם One Championship.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217065000 +0000" stop="20261217070500 +0000" channel="ONE2.HD.il">
     <title lang="he">תוצרת איטליה</title>
     <sub-title lang="he">יובנטוס(ש.ח)</sub-title>
     <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217070500 +0000" stop="20261217073200 +0000" channel="ONE2.HD.il">
     <title lang="he">המיטב בסרייה A</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217073200 +0000" stop="20261217091900 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">אודינזה/פרוזינונה(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: אודינזה מארחת את פרוזינונה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217091900 +0000" stop="20261217095100 +0000" channel="ONE2.HD.il">
     <title lang="he">פול אימפקט</title>
     <sub-title lang="he">מחזור 14(ש.ח)</sub-title>
     <desc lang="he">כדורגל. מחזור 14: תיעוד בלעדי של כל הרגעים המרגשים והמפתיעים שאסור לכם לפספס במחזור ה-14 בליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217095100 +0000" stop="20261217113600 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">לצ'ה/ססואולו(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: לצ'ה מארחת את ססואולו.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217113600 +0000" stop="20261217120400 +0000" channel="ONE2.HD.il">
     <title lang="he">המיטב בסרייה A</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217120400 +0000" stop="20261217122000 +0000" channel="ONE2.HD.il">
     <title lang="he">תוצרת איטליה</title>
     <sub-title lang="he">קליארי(ש.ח)</sub-title>
     <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217122000 +0000" stop="20261217131300 +0000" channel="ONE2.HD.il">
     <title lang="he">פורמולה E</title>
     <sub-title lang="he">ברלין(ש.ח)</sub-title>
     <desc lang="he">הרגעים הגדולים מתוך סיבוב 6 של פורמולה E- אליפות המרוצים החשמלית שמביאה אקשן למסלולים עירוניים ברחבי העולם. הפעם מברלין (גרמניה).</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217131300 +0000" stop="20261217134400 +0000" channel="ONE2.HD.il">
     <title lang="he">מסע בעולם הכדורגל</title>
     <sub-title lang="he">פניני(ש.ח)</sub-title>
     <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217134400 +0000" stop="20261217140100 +0000" channel="ONE2.HD.il">
     <title lang="he">תוצרת איטליה</title>
     <sub-title lang="he">יובנטוס(ש.ח)</sub-title>
     <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217140100 +0000" stop="20261217155300 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">לאציו/רומא(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: לאציו מארחת את רומא.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217155300 +0000" stop="20261217161000 +0000" channel="ONE2.HD.il">
     <title lang="he">תוצרת איטליה</title>
     <sub-title lang="he">גנואה(ש.ח)</sub-title>
     <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217161000 +0000" stop="20261217163500 +0000" channel="ONE2.HD.il">
     <title lang="he">המיטב בסרייה A</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217163500 +0000" stop="20261217170500 +0000" channel="ONE2.HD.il">
     <title lang="he">פול אימפקט</title>
     <sub-title lang="he">מחזור 15</sub-title>
     <desc lang="he">כדורגל. מחזור 15. תיעוד בלעדי של כל הרגעים המרגשים והמפתיעים שאסור לכם לפספס במחזור ה-15 בליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217170500 +0000" stop="20261217172200 +0000" channel="ONE2.HD.il">
     <title lang="he">תוצרת איטליה</title>
     <sub-title lang="he">גנואה(ש.ח)</sub-title>
     <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217172200 +0000" stop="20261217190800 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">יובנטוס/מונצה(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: יובנטוס מארחת את מונצה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217190800 +0000" stop="20261217193300 +0000" channel="ONE2.HD.il">
     <title lang="he">המיטב בסרייה A</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217193300 +0000" stop="20261217200300 +0000" channel="ONE2.HD.il">
     <title lang="he">מסע בעולם הכדורגל</title>
     <sub-title lang="he">פניני(ש.ח)</sub-title>
     <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217200300 +0000" stop="20261217214900 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">נאפולי/מילאן(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: נאפולי מארחת את מילאן.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217214900 +0000" stop="20261217233700 +0000" channel="ONE2.HD.il">
     <title lang="he">ל. איטלקית 2026/27</title>
     <sub-title lang="he">קומו/בולוניה(ש.ח)</sub-title>
     <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: קומו מארחת את בולוניה.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261217233700 +0000" stop="20261218000400 +0000" channel="ONE2.HD.il">
     <title lang="he">המיטב בסרייה A</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261218000400 +0000" stop="20261218003500 +0000" channel="ONE2.HD.il">
     <title lang="he">מסע בעולם הכדורגל</title>
     <sub-title lang="he">פניני(ש.ח)</sub-title>
     <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261218003500 +0000" stop="20261218005500 +0000" channel="ONE2.HD.il">
     <title lang="he">תוצרת איטליה</title>
     <sub-title lang="he">קליארי(ש.ח)</sub-title>
     <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261218005500 +0000" stop="20261218040000 +0000" channel="ONE2.HD.il">
     <title lang="he">One Championship</title>
     <sub-title lang="he">אירוע 173(ש.ח)</sub-title>
     <desc lang="he">אומנויות לחימה - אירוע קרבות של ארגון הלחימה הגדול בעולם One Championship.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261218040000 +0000" stop="20261218045500 +0000" channel="ONE2.HD.il">
     <title lang="he">פורמולה E</title>
     <sub-title lang="he">סאו פאולו(ש.ח)</sub-title>
     <desc lang="he">כל הרגעים הגדולים מפתיחת עונת פורמולה E - אליפות המכוניות החשמליות שמביאה מרוצים צמודים ברחובות הערים הגדולות בעולם. הסיבוב הראשון בסאו פאולו סיפק קרבות, עקיפות ומתח עד הדגל המשובץ.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <programme start="20261218045500 +0000" stop="20261218052600 +0000" channel="ONE2.HD.il">
     <title lang="he">פול אימפקט</title>
     <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
     <desc lang="he">כדורגל. מחזור 15. תיעוד בלעדי של כל הרגעים המרגשים והמפתיעים שאסור לכם לפספס במחזור ה-15 בליגה האיטלקית.</desc>
     <category lang="he">ספורט</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/b8600a910e12409eb109883f02ca0821/version/0" />
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218052600 +0000" stop="20261218071300 +0000" channel="ONE2.HD.il">
+    <title lang="he">ל. איטלקית 2026/27</title>
+    <sub-title lang="he">נאפולי/מילאן(ש.ח)</sub-title>
+    <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: נאפולי מארחת את מילאן.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218071300 +0000" stop="20261218074000 +0000" channel="ONE2.HD.il">
+    <title lang="he">המיטב בסרייה A</title>
+    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
+    <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218074000 +0000" stop="20261218081000 +0000" channel="ONE2.HD.il">
+    <title lang="he">מסע בעולם הכדורגל</title>
+    <sub-title lang="he">פניני(ש.ח)</sub-title>
+    <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218081000 +0000" stop="20261218084100 +0000" channel="ONE2.HD.il">
+    <title lang="he">פול אימפקט</title>
+    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
+    <desc lang="he">כדורגל. מחזור 15. תיעוד בלעדי של כל הרגעים המרגשים והמפתיעים שאסור לכם לפספס במחזור ה-15 בליגה האיטלקית.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218084100 +0000" stop="20261218093100 +0000" channel="ONE2.HD.il">
+    <title lang="he">פורמולה E</title>
+    <sub-title lang="he">מונאקו(ש.ח)</sub-title>
+    <desc lang="he">הרגעים הגדולים מתוך סיבוב 6 של פורמולה E - אליפות המרוצים החשמלית שמביאה אקשן למסלולים עירוניים ברחבי העולם. הפעם ממונאקו (צרפת).</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218093100 +0000" stop="20261218094300 +0000" channel="ONE2.HD.il">
+    <title lang="he">תוצרת איטליה</title>
+    <sub-title lang="he">יובנטוס(ש.ח)</sub-title>
+    <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218094300 +0000" stop="20261218113000 +0000" channel="ONE2.HD.il">
+    <title lang="he">ל. איטלקית 2026/27</title>
+    <sub-title lang="he">יובנטוס/מונצה(ש.ח)</sub-title>
+    <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: יובנטוס מארחת את מונצה.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218113000 +0000" stop="20261218114500 +0000" channel="ONE2.HD.il">
+    <title lang="he">תוצרת איטליה</title>
+    <sub-title lang="he">קומו(ש.ח)</sub-title>
+    <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218114500 +0000" stop="20261218133000 +0000" channel="ONE2.HD.il">
+    <title lang="he">ל. איטלקית 2026/27</title>
+    <sub-title lang="he">לאציו/רומא(ש.ח)</sub-title>
+    <desc lang="he">ליגה איטלקית 2026/27, מחזור 15: לאציו מארחת את רומא.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218133000 +0000" stop="20261218163000 +0000" channel="ONE2.HD.il">
+    <title lang="he">ישיר! One Championship</title>
+    <sub-title lang="he">אירוע 182</sub-title>
+    <desc lang="he">אומנויות לחימה. אירוע קרבות של ארגון הלחימה הגדול בעולם One Championship.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218163000 +0000" stop="20261218165700 +0000" channel="ONE2.HD.il">
+    <title lang="he">מסע בעולם הכדורגל</title>
+    <sub-title lang="he">פניני(ש.ח)</sub-title>
+    <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218165700 +0000" stop="20261218172400 +0000" channel="ONE2.HD.il">
+    <title lang="he">מגזין הכנה למחזור בסרייה A</title>
+    <sub-title lang="he">מחזור 16</sub-title>
+    <desc lang="he">כדורגל. מחזור 16. תוכנית הכנה לקראת המחזור ה-16 בליגה האיטלקית, עם כתבות, ראיונות וכל מה שצריך לדעת לקראת המשחקים.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218172400 +0000" stop="20261218193900 +0000" channel="ONE2.HD.il">
+    <title lang="he">ישיר! ל. איטלקית 2026/27</title>
+    <sub-title lang="he">פרוזינונה/לאציו</sub-title>
+    <desc lang="he">ליגה איטלקית 2026/27, מחזור 16: פרוזינונה מארחת את לאציו.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218193900 +0000" stop="20261218214300 +0000" channel="ONE2.HD.il">
+    <title lang="he">ישיר! ל. איטלקית 2026/27</title>
+    <sub-title lang="he">לצ'ה/אינטר</sub-title>
+    <desc lang="he">ליגה איטלקית 2026/27, מחזור 16: לצ'ה מארחת את אינטר.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218214300 +0000" stop="20261218233000 +0000" channel="ONE2.HD.il">
+    <title lang="he">ל. איטלקית 2026/27</title>
+    <sub-title lang="he">פרוזינונה/לאציו(ש.ח)</sub-title>
+    <desc lang="he">ליגה איטלקית 2026/27, מחזור 16: פרוזינונה מארחת את לאציו.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218233000 +0000" stop="20261218235800 +0000" channel="ONE2.HD.il">
+    <title lang="he">מגזין הכנה למחזור בסרייה A</title>
+    <sub-title lang="he">מחזור 16(ש.ח)</sub-title>
+    <desc lang="he">כדורגל. מחזור 16. תוכנית הכנה לקראת המחזור ה-16 בליגה האיטלקית, עם כתבות, ראיונות וכל מה שצריך לדעת לקראת המשחקים.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261218235800 +0000" stop="20261219001400 +0000" channel="ONE2.HD.il">
+    <title lang="he">תוצרת איטליה</title>
+    <sub-title lang="he">קליארי(ש.ח)</sub-title>
+    <desc lang="he">התרבות והכדורגל הצבעוניים והתוססים מארץ המגף מנקודת מבטם של שחקני סרייה א'.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261219001400 +0000" stop="20261219004300 +0000" channel="ONE2.HD.il">
+    <title lang="he">מסע בעולם הכדורגל</title>
+    <sub-title lang="he">פניני(ש.ח)</sub-title>
+    <desc lang="he">בפרק של "מסע בעולם הכדורגל" נחשף סיפורה של חברת פניני האיטלקית, שהפכה את מדבקות הכדורגל לתופעה עולמית. מהאלבום הראשון ועד לתהליך הייצור של ימינו, מסע נוסטלגי בעקבות מסורת שמחברת בין דורות.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261219004300 +0000" stop="20261219010800 +0000" channel="ONE2.HD.il">
+    <title lang="he">המיטב בסרייה A</title>
+    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
+    <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261219010800 +0000" stop="20261219020000 +0000" channel="ONE2.HD.il">
+    <title lang="he">פורמולה E</title>
+    <sub-title lang="he">מדריד(ש.ח)</sub-title>
+    <desc lang="he">הרגעים הגדולים מתוך סיבוב 6 של פורמולה E- אליפות המרוצים החשמלית שמביאה אקשן למסלולים עירוניים ברחבי העולם. הפעם ממדריד (ספרד).</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219050100 +0000" channel="ONE2.HD.il">
+    <title lang="he">ישיר! One Championship</title>
+    <sub-title lang="he">Fight Night 50</sub-title>
+    <desc lang="he">אומנויות לחימה. אירוע Fight Night 50: בראבו נגד קויאטה.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
+  </programme>
+  <programme start="20261219050100 +0000" stop="20261219052800 +0000" channel="ONE2.HD.il">
+    <title lang="he">המיטב בסרייה A</title>
+    <sub-title lang="he">מחזור 15(ש.ח)</sub-title>
+    <desc lang="he">התקצירים והאירועים מהמחזור ה-15 של הליגה האיטלקית.</desc>
+    <category lang="he">ספורט</category>
+    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/5bc58e3dfae84ad6b7239cd4063ac88a/version/0" />
   </programme>
   <channel id="STAR.SPORTS.1.in">
     <icon src="https://imagesdishtvd2h.whatsonindia.com/dasimages/channel/landscape/360x270/VmljN1kZ.png" />
